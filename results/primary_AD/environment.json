@@ -1,0 +1,14 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "lifelines": "0.30.3",
+  "xgboost": "3.2.0",
+  "seed": 2026,
+  "outcome": "AD",
+  "n_boot": 1000,
+  "repeats": 10,
+  "held_out_centres": 8,
+  "total_centres": 42
+}

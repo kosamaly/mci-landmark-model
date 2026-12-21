@@ -1,0 +1,46 @@
+Cohort,Bootstrap,Comparison,Metric,Diff,Lo,Hi
+Held-out NACC,participant,C_plus_CDRSB minus A,C,0.0155,0.006,0.0264
+Held-out NACC,participant,C_plus_CDRSB minus A,AUC2,0.0156,0.0029,0.0294
+Held-out NACC,participant,C_plus_CDRSB minus A,AUC4,0.0046,-0.0121,0.0208
+Held-out NACC,participant,C_plus_CDRSB minus A,IPA2,0.0168,-0.014,0.0476
+Held-out NACC,participant,C_plus_CDRSB minus A,IPA4,0.001,-0.0372,0.0361
+Held-out NACC,participant,NoAPOE4 minus A,C,-0.0003,-0.0061,0.0055
+Held-out NACC,participant,NoAPOE4 minus A,AUC2,-0.0011,-0.0092,0.0069
+Held-out NACC,participant,NoAPOE4 minus A,AUC4,-0.0055,-0.0143,0.003
+Held-out NACC,participant,NoAPOE4 minus A,IPA2,0.0004,-0.0161,0.0153
+Held-out NACC,participant,NoAPOE4 minus A,IPA4,-0.0064,-0.0249,0.0124
+Held-out NACC,participant,BaselineOnly minus A,C,-0.0331,-0.0499,-0.0172
+Held-out NACC,participant,BaselineOnly minus A,AUC2,-0.0442,-0.0674,-0.0234
+Held-out NACC,participant,BaselineOnly minus A,AUC4,-0.0468,-0.0762,-0.0199
+Held-out NACC,participant,BaselineOnly minus A,IPA2,-0.089,-0.1272,-0.0522
+Held-out NACC,participant,BaselineOnly minus A,IPA4,-0.0869,-0.1371,-0.0385
+Held-out NACC,centre-cluster,C_plus_CDRSB minus A,C,0.0155,0.0069,0.0281
+Held-out NACC,centre-cluster,C_plus_CDRSB minus A,AUC2,0.0156,0.0036,0.0364
+Held-out NACC,centre-cluster,C_plus_CDRSB minus A,AUC4,0.0046,-0.011,0.0362
+Held-out NACC,centre-cluster,C_plus_CDRSB minus A,IPA2,0.0168,-0.0154,0.0777
+Held-out NACC,centre-cluster,C_plus_CDRSB minus A,IPA4,0.001,-0.0312,0.0854
+Held-out NACC,centre-cluster,NoAPOE4 minus A,C,-0.0003,-0.0069,0.0056
+Held-out NACC,centre-cluster,NoAPOE4 minus A,AUC2,-0.0011,-0.0081,0.0073
+Held-out NACC,centre-cluster,NoAPOE4 minus A,AUC4,-0.0055,-0.016,0.0014
+Held-out NACC,centre-cluster,NoAPOE4 minus A,IPA2,0.0004,-0.0111,0.0134
+Held-out NACC,centre-cluster,NoAPOE4 minus A,IPA4,-0.0064,-0.0239,0.0105
+Held-out NACC,centre-cluster,BaselineOnly minus A,C,-0.0331,-0.0577,-0.011
+Held-out NACC,centre-cluster,BaselineOnly minus A,AUC2,-0.0442,-0.0747,-0.0122
+Held-out NACC,centre-cluster,BaselineOnly minus A,AUC4,-0.0468,-0.0811,-0.0109
+Held-out NACC,centre-cluster,BaselineOnly minus A,IPA2,-0.089,-0.1343,-0.0493
+Held-out NACC,centre-cluster,BaselineOnly minus A,IPA4,-0.0869,-0.1376,-0.0173
+ADNI,participant,C_plus_CDRSB minus A,C,0.0059,-0.0042,0.016
+ADNI,participant,C_plus_CDRSB minus A,AUC2,0.0027,-0.0101,0.0144
+ADNI,participant,C_plus_CDRSB minus A,AUC4,0.0088,-0.0029,0.0204
+ADNI,participant,C_plus_CDRSB minus A,IPA2,-0.0079,-0.0426,0.0233
+ADNI,participant,C_plus_CDRSB minus A,IPA4,0.0048,-0.0279,0.0339
+ADNI,participant,NoAPOE4 minus A,C,-0.0092,-0.0164,-0.0014
+ADNI,participant,NoAPOE4 minus A,AUC2,-0.0088,-0.0182,0.001
+ADNI,participant,NoAPOE4 minus A,AUC4,-0.0073,-0.0175,0.003
+ADNI,participant,NoAPOE4 minus A,IPA2,-0.0168,-0.0375,0.0031
+ADNI,participant,NoAPOE4 minus A,IPA4,-0.0199,-0.041,0.0045
+ADNI,participant,BaselineOnly minus A,C,-0.0814,-0.1031,-0.0587
+ADNI,participant,BaselineOnly minus A,AUC2,-0.0839,-0.1127,-0.0546
+ADNI,participant,BaselineOnly minus A,AUC4,-0.0837,-0.1187,-0.0512
+ADNI,participant,BaselineOnly minus A,IPA2,-0.1635,-0.2139,-0.1095
+ADNI,participant,BaselineOnly minus A,IPA4,-0.1981,-0.2657,-0.1327

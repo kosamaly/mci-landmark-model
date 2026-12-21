@@ -1,0 +1,379 @@
+Cohort,Bootstrap,Set,Model,Metric,Estimate,Lo,Hi
+Held-out NACC,participant,A,Ensemble,C,0.7775,0.7548,0.8005
+Held-out NACC,participant,A,Ensemble,CalSlope,1.1254,1.0212,1.2483
+Held-out NACC,participant,A,Ensemble,AUC2,0.8314,0.7973,0.8611
+Held-out NACC,participant,A,Ensemble,Brier2,0.1416,0.1289,0.1561
+Held-out NACC,participant,A,Ensemble,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,A,Ensemble,IPA2,0.3016,0.2397,0.3545
+Held-out NACC,participant,A,Ensemble,Pred2,0.3013,0.2873,0.3168
+Held-out NACC,participant,A,Ensemble,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,A,Ensemble,OE2,0.9383,0.8551,1.0294
+Held-out NACC,participant,A,Ensemble,CITL2,-0.0899,-0.2187,0.0421
+Held-out NACC,participant,A,Ensemble,AUC4,0.842,0.8092,0.8749
+Held-out NACC,participant,A,Ensemble,Brier4,0.1611,0.1442,0.1772
+Held-out NACC,participant,A,Ensemble,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,A,Ensemble,IPA4,0.3468,0.2804,0.4153
+Held-out NACC,participant,A,Ensemble,Pred4,0.4641,0.4471,0.4814
+Held-out NACC,participant,A,Ensemble,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,A,Ensemble,OE4,0.9536,0.8855,1.0316
+Held-out NACC,participant,A,Ensemble,CITL4,-0.087,-0.2146,0.0596
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,C,0.7931,0.771,0.8158
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,CalSlope,1.0283,0.9336,1.1504
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,AUC2,0.847,0.8159,0.8747
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Brier2,0.1382,0.1244,0.1522
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,IPA2,0.3184,0.2508,0.3786
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Pred2,0.318,0.3029,0.3341
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,OE2,0.8889,0.8092,0.9789
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,CITL2,-0.1682,-0.2975,-0.031
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,AUC4,0.8466,0.8137,0.8774
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Brier4,0.1609,0.1441,0.1778
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,IPA4,0.3478,0.2767,0.4143
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Pred4,0.4811,0.4639,0.5
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,OE4,0.9199,0.854,0.9929
+Held-out NACC,participant,C_plus_CDRSB,Ensemble,CITL4,-0.1551,-0.282,-0.0138
+Held-out NACC,participant,NoAPOE4,Ensemble,C,0.7772,0.7535,0.8008
+Held-out NACC,participant,NoAPOE4,Ensemble,CalSlope,1.1354,1.0252,1.2556
+Held-out NACC,participant,NoAPOE4,Ensemble,AUC2,0.8303,0.7958,0.8595
+Held-out NACC,participant,NoAPOE4,Ensemble,Brier2,0.1415,0.1293,0.156
+Held-out NACC,participant,NoAPOE4,Ensemble,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,NoAPOE4,Ensemble,IPA2,0.302,0.2418,0.3536
+Held-out NACC,participant,NoAPOE4,Ensemble,Pred2,0.302,0.2883,0.3159
+Held-out NACC,participant,NoAPOE4,Ensemble,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,NoAPOE4,Ensemble,OE2,0.9361,0.853,1.0275
+Held-out NACC,participant,NoAPOE4,Ensemble,CITL2,-0.0934,-0.2218,0.0396
+Held-out NACC,participant,NoAPOE4,Ensemble,AUC4,0.8364,0.8017,0.868
+Held-out NACC,participant,NoAPOE4,Ensemble,Brier4,0.1627,0.1468,0.1792
+Held-out NACC,participant,NoAPOE4,Ensemble,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,NoAPOE4,Ensemble,IPA4,0.3404,0.2738,0.4035
+Held-out NACC,participant,NoAPOE4,Ensemble,Pred4,0.464,0.447,0.4811
+Held-out NACC,participant,NoAPOE4,Ensemble,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,NoAPOE4,Ensemble,OE4,0.9537,0.8861,1.0307
+Held-out NACC,participant,NoAPOE4,Ensemble,CITL4,-0.0868,-0.2158,0.0583
+Held-out NACC,participant,BaselineOnly,Ensemble,C,0.7444,0.7187,0.7691
+Held-out NACC,participant,BaselineOnly,Ensemble,CalSlope,1.1677,1.0166,1.3208
+Held-out NACC,participant,BaselineOnly,Ensemble,AUC2,0.7872,0.752,0.8198
+Held-out NACC,participant,BaselineOnly,Ensemble,Brier2,0.1597,0.1472,0.1737
+Held-out NACC,participant,BaselineOnly,Ensemble,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,BaselineOnly,Ensemble,IPA2,0.2126,0.1591,0.2589
+Held-out NACC,participant,BaselineOnly,Ensemble,Pred2,0.2871,0.2766,0.2978
+Held-out NACC,participant,BaselineOnly,Ensemble,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,BaselineOnly,Ensemble,OE2,0.9847,0.8924,1.0863
+Held-out NACC,participant,BaselineOnly,Ensemble,CITL2,-0.0216,-0.157,0.1187
+Held-out NACC,participant,BaselineOnly,Ensemble,AUC4,0.7952,0.7564,0.8321
+Held-out NACC,participant,BaselineOnly,Ensemble,Brier4,0.1826,0.168,0.198
+Held-out NACC,participant,BaselineOnly,Ensemble,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,BaselineOnly,Ensemble,IPA4,0.2599,0.1971,0.3203
+Held-out NACC,participant,BaselineOnly,Ensemble,Pred4,0.4492,0.436,0.4633
+Held-out NACC,participant,BaselineOnly,Ensemble,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,BaselineOnly,Ensemble,OE4,0.9852,0.9133,1.0638
+Held-out NACC,participant,BaselineOnly,Ensemble,CITL4,-0.027,-0.1586,0.1156
+Held-out NACC,participant,A,Cox,C,0.7741,0.7509,0.798
+Held-out NACC,participant,A,Cox,CalSlope,0.9979,0.8966,1.1489
+Held-out NACC,participant,A,Cox,AUC2,0.8286,0.7936,0.8596
+Held-out NACC,participant,A,Cox,Brier2,0.143,0.1303,0.1567
+Held-out NACC,participant,A,Cox,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,A,Cox,IPA2,0.2947,0.2353,0.3471
+Held-out NACC,participant,A,Cox,Pred2,0.2991,0.2862,0.3138
+Held-out NACC,participant,A,Cox,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,A,Cox,OE2,0.9452,0.8639,1.0383
+Held-out NACC,participant,A,Cox,CITL2,-0.0795,-0.2045,0.0539
+Held-out NACC,participant,A,Cox,AUC4,0.8349,0.8014,0.8681
+Held-out NACC,participant,A,Cox,Brier4,0.1655,0.1503,0.1809
+Held-out NACC,participant,A,Cox,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,A,Cox,IPA4,0.329,0.2647,0.3908
+Held-out NACC,participant,A,Cox,Pred4,0.4618,0.446,0.4788
+Held-out NACC,participant,A,Cox,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,A,Cox,OE4,0.9583,0.8891,1.0385
+Held-out NACC,participant,A,Cox,CITL4,-0.0778,-0.2066,0.0723
+Held-out NACC,participant,A,XGB-shallow,C,0.7784,0.7553,0.801
+Held-out NACC,participant,A,XGB-shallow,CalSlope,1.1504,1.0362,1.2796
+Held-out NACC,participant,A,XGB-shallow,AUC2,0.8319,0.7971,0.8616
+Held-out NACC,participant,A,XGB-shallow,Brier2,0.1421,0.1299,0.1568
+Held-out NACC,participant,A,XGB-shallow,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,A,XGB-shallow,IPA2,0.299,0.2384,0.3526
+Held-out NACC,participant,A,XGB-shallow,Pred2,0.2994,0.2857,0.314
+Held-out NACC,participant,A,XGB-shallow,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,A,XGB-shallow,OE2,0.9442,0.8601,1.0393
+Held-out NACC,participant,A,XGB-shallow,CITL2,-0.081,-0.2096,0.0546
+Held-out NACC,participant,A,XGB-shallow,AUC4,0.8435,0.81,0.8762
+Held-out NACC,participant,A,XGB-shallow,Brier4,0.16,0.1431,0.1766
+Held-out NACC,participant,A,XGB-shallow,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,A,XGB-shallow,IPA4,0.3511,0.2842,0.4182
+Held-out NACC,participant,A,XGB-shallow,Pred4,0.4627,0.446,0.4803
+Held-out NACC,participant,A,XGB-shallow,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,A,XGB-shallow,OE4,0.9564,0.8884,1.0341
+Held-out NACC,participant,A,XGB-shallow,CITL4,-0.0814,-0.2096,0.0649
+Held-out NACC,participant,A,XGB-deep,C,0.7748,0.7514,0.7976
+Held-out NACC,participant,A,XGB-deep,CalSlope,1.1487,1.0336,1.2672
+Held-out NACC,participant,A,XGB-deep,AUC2,0.8279,0.7935,0.8577
+Held-out NACC,participant,A,XGB-deep,Brier2,0.1431,0.1305,0.1579
+Held-out NACC,participant,A,XGB-deep,BrierNull2,0.2027,0.1895,0.216
+Held-out NACC,participant,A,XGB-deep,IPA2,0.2941,0.2327,0.3458
+Held-out NACC,participant,A,XGB-deep,Pred2,0.2996,0.2859,0.3146
+Held-out NACC,participant,A,XGB-deep,Obs2,0.2827,0.2541,0.3157
+Held-out NACC,participant,A,XGB-deep,OE2,0.9434,0.858,1.0386
+Held-out NACC,participant,A,XGB-deep,CITL2,-0.0822,-0.2145,0.0551
+Held-out NACC,participant,A,XGB-deep,AUC4,0.8393,0.8052,0.8728
+Held-out NACC,participant,A,XGB-deep,Brier4,0.1615,0.1446,0.1783
+Held-out NACC,participant,A,XGB-deep,BrierNull4,0.2467,0.2412,0.2497
+Held-out NACC,participant,A,XGB-deep,IPA4,0.3454,0.2773,0.4138
+Held-out NACC,participant,A,XGB-deep,Pred4,0.4625,0.4454,0.48
+Held-out NACC,participant,A,XGB-deep,Obs4,0.4425,0.4065,0.4837
+Held-out NACC,participant,A,XGB-deep,OE4,0.9568,0.8887,1.0337
+Held-out NACC,participant,A,XGB-deep,CITL4,-0.0806,-0.2101,0.0649
+Held-out NACC,centre-cluster,A,Ensemble,C,0.7775,0.7472,0.8191
+Held-out NACC,centre-cluster,A,Ensemble,CalSlope,1.1254,1.0417,1.2943
+Held-out NACC,centre-cluster,A,Ensemble,AUC2,0.8314,0.7901,0.8626
+Held-out NACC,centre-cluster,A,Ensemble,Brier2,0.1416,0.1096,0.1704
+Held-out NACC,centre-cluster,A,Ensemble,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,A,Ensemble,IPA2,0.3016,0.2385,0.3484
+Held-out NACC,centre-cluster,A,Ensemble,Pred2,0.3013,0.2288,0.3654
+Held-out NACC,centre-cluster,A,Ensemble,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,A,Ensemble,OE2,0.9383,0.8482,0.9906
+Held-out NACC,centre-cluster,A,Ensemble,CITL2,-0.0899,-0.2204,-0.0127
+Held-out NACC,centre-cluster,A,Ensemble,AUC4,0.842,0.8016,0.8565
+Held-out NACC,centre-cluster,A,Ensemble,Brier4,0.1611,0.1382,0.1829
+Held-out NACC,centre-cluster,A,Ensemble,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,A,Ensemble,IPA4,0.3468,0.2616,0.3767
+Held-out NACC,centre-cluster,A,Ensemble,Pred4,0.4641,0.3662,0.5508
+Held-out NACC,centre-cluster,A,Ensemble,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,A,Ensemble,OE4,0.9536,0.8562,1.0263
+Held-out NACC,centre-cluster,A,Ensemble,CITL4,-0.087,-0.239,0.0543
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,C,0.7931,0.7661,0.8382
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,CalSlope,1.0283,0.9464,1.1397
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,AUC2,0.847,0.8146,0.8789
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Brier2,0.1382,0.1036,0.1654
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,IPA2,0.3184,0.2614,0.3775
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Pred2,0.318,0.2452,0.3762
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,OE2,0.8889,0.8096,0.9447
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,CITL2,-0.1682,-0.2802,-0.086
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,AUC4,0.8466,0.8142,0.8711
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Brier4,0.1609,0.138,0.1757
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,IPA4,0.3478,0.2896,0.3924
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Pred4,0.4811,0.3856,0.5554
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,OE4,0.9199,0.8051,1.0167
+Held-out NACC,centre-cluster,C_plus_CDRSB,Ensemble,CITL4,-0.1551,-0.3442,0.0335
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,C,0.7772,0.749,0.8148
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,CalSlope,1.1354,1.0592,1.2833
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,AUC2,0.8303,0.7918,0.856
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Brier2,0.1415,0.1097,0.1694
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,IPA2,0.302,0.2458,0.3407
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Pred2,0.302,0.2317,0.3646
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,OE2,0.9361,0.8506,0.9814
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,CITL2,-0.0934,-0.2071,-0.0253
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,AUC4,0.8364,0.8024,0.8476
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Brier4,0.1627,0.1422,0.1804
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,IPA4,0.3404,0.2701,0.3629
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Pred4,0.464,0.3686,0.5481
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,OE4,0.9537,0.8542,1.0266
+Held-out NACC,centre-cluster,NoAPOE4,Ensemble,CITL4,-0.0868,-0.2394,0.0547
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,C,0.7444,0.7114,0.8005
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,CalSlope,1.1677,1.0184,1.3643
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,AUC2,0.7872,0.7422,0.8452
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Brier2,0.1597,0.1256,0.1876
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,IPA2,0.2126,0.1562,0.2691
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Pred2,0.2871,0.2285,0.3407
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,OE2,0.9847,0.88,1.0317
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,CITL2,-0.0216,-0.1641,0.0475
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,AUC4,0.7952,0.7503,0.833
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Brier4,0.1826,0.1539,0.2023
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,IPA4,0.2599,0.1852,0.3082
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Pred4,0.4492,0.3697,0.5204
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,OE4,0.9852,0.8462,1.0903
+Held-out NACC,centre-cluster,BaselineOnly,Ensemble,CITL4,-0.027,-0.2553,0.1763
+Held-out NACC,centre-cluster,A,Cox,C,0.7741,0.7422,0.8141
+Held-out NACC,centre-cluster,A,Cox,CalSlope,0.9979,0.9074,1.2297
+Held-out NACC,centre-cluster,A,Cox,AUC2,0.8286,0.7899,0.8541
+Held-out NACC,centre-cluster,A,Cox,Brier2,0.143,0.1121,0.1701
+Held-out NACC,centre-cluster,A,Cox,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,A,Cox,IPA2,0.2947,0.2426,0.3306
+Held-out NACC,centre-cluster,A,Cox,Pred2,0.2991,0.2294,0.3606
+Held-out NACC,centre-cluster,A,Cox,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,A,Cox,OE2,0.9452,0.8509,0.9933
+Held-out NACC,centre-cluster,A,Cox,CITL2,-0.0795,-0.2061,-0.0094
+Held-out NACC,centre-cluster,A,Cox,AUC4,0.8349,0.7803,0.8579
+Held-out NACC,centre-cluster,A,Cox,Brier4,0.1655,0.1402,0.1885
+Held-out NACC,centre-cluster,A,Cox,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,A,Cox,IPA4,0.329,0.2381,0.3645
+Held-out NACC,centre-cluster,A,Cox,Pred4,0.4618,0.3673,0.5449
+Held-out NACC,centre-cluster,A,Cox,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,A,Cox,OE4,0.9583,0.8546,1.0346
+Held-out NACC,centre-cluster,A,Cox,CITL4,-0.0778,-0.2406,0.0703
+Held-out NACC,centre-cluster,A,XGB-shallow,C,0.7784,0.7478,0.8195
+Held-out NACC,centre-cluster,A,XGB-shallow,CalSlope,1.1504,1.0512,1.3541
+Held-out NACC,centre-cluster,A,XGB-shallow,AUC2,0.8319,0.788,0.8664
+Held-out NACC,centre-cluster,A,XGB-shallow,Brier2,0.1421,0.1096,0.172
+Held-out NACC,centre-cluster,A,XGB-shallow,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,A,XGB-shallow,IPA2,0.299,0.2317,0.3516
+Held-out NACC,centre-cluster,A,XGB-shallow,Pred2,0.2994,0.2308,0.3609
+Held-out NACC,centre-cluster,A,XGB-shallow,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,A,XGB-shallow,OE2,0.9442,0.8475,0.9913
+Held-out NACC,centre-cluster,A,XGB-shallow,CITL2,-0.081,-0.216,-0.0124
+Held-out NACC,centre-cluster,A,XGB-shallow,AUC4,0.8435,0.8062,0.8572
+Held-out NACC,centre-cluster,A,XGB-shallow,Brier4,0.16,0.1386,0.1801
+Held-out NACC,centre-cluster,A,XGB-shallow,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,A,XGB-shallow,IPA4,0.3511,0.2724,0.3791
+Held-out NACC,centre-cluster,A,XGB-shallow,Pred4,0.4627,0.3693,0.5464
+Held-out NACC,centre-cluster,A,XGB-shallow,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,A,XGB-shallow,OE4,0.9564,0.851,1.0342
+Held-out NACC,centre-cluster,A,XGB-shallow,CITL4,-0.0814,-0.2464,0.0677
+Held-out NACC,centre-cluster,A,XGB-deep,C,0.7748,0.7439,0.8159
+Held-out NACC,centre-cluster,A,XGB-deep,CalSlope,1.1487,1.0467,1.2983
+Held-out NACC,centre-cluster,A,XGB-deep,AUC2,0.8279,0.7839,0.8621
+Held-out NACC,centre-cluster,A,XGB-deep,Brier2,0.1431,0.1103,0.173
+Held-out NACC,centre-cluster,A,XGB-deep,BrierNull2,0.2027,0.1645,0.2262
+Held-out NACC,centre-cluster,A,XGB-deep,IPA2,0.2941,0.2272,0.3462
+Held-out NACC,centre-cluster,A,XGB-deep,Pred2,0.2996,0.2298,0.3617
+Held-out NACC,centre-cluster,A,XGB-deep,Obs2,0.2827,0.2076,0.3459
+Held-out NACC,centre-cluster,A,XGB-deep,OE2,0.9434,0.8482,0.9946
+Held-out NACC,centre-cluster,A,XGB-deep,CITL2,-0.0822,-0.213,-0.0075
+Held-out NACC,centre-cluster,A,XGB-deep,AUC4,0.8393,0.8016,0.854
+Held-out NACC,centre-cluster,A,XGB-deep,Brier4,0.1615,0.1398,0.1823
+Held-out NACC,centre-cluster,A,XGB-deep,BrierNull4,0.2467,0.2167,0.2499
+Held-out NACC,centre-cluster,A,XGB-deep,IPA4,0.3454,0.2653,0.3759
+Held-out NACC,centre-cluster,A,XGB-deep,Pred4,0.4625,0.3674,0.5468
+Held-out NACC,centre-cluster,A,XGB-deep,Obs4,0.4425,0.3175,0.5506
+Held-out NACC,centre-cluster,A,XGB-deep,OE4,0.9568,0.8547,1.0322
+Held-out NACC,centre-cluster,A,XGB-deep,CITL4,-0.0806,-0.2396,0.0659
+ADNI,participant,A,Ensemble,C,0.8257,0.8027,0.8486
+ADNI,participant,A,Ensemble,CalSlope,1.2738,1.1444,1.4389
+ADNI,participant,A,Ensemble,AUC2,0.8751,0.8422,0.9034
+ADNI,participant,A,Ensemble,Brier2,0.1157,0.102,0.1292
+ADNI,participant,A,Ensemble,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,A,Ensemble,IPA2,0.3192,0.2415,0.3875
+ADNI,participant,A,Ensemble,Pred2,0.2671,0.2517,0.2828
+ADNI,participant,A,Ensemble,Obs2,0.217,0.1853,0.2471
+ADNI,participant,A,Ensemble,OE2,0.8125,0.704,0.9066
+ADNI,participant,A,Ensemble,CITL2,-0.2737,-0.4506,-0.1305
+ADNI,participant,A,Ensemble,AUC4,0.8739,0.8379,0.9063
+ADNI,participant,A,Ensemble,Brier4,0.1365,0.1193,0.1557
+ADNI,participant,A,Ensemble,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,A,Ensemble,IPA4,0.3989,0.3129,0.474
+ADNI,participant,A,Ensemble,Pred4,0.4195,0.3992,0.4386
+ADNI,participant,A,Ensemble,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,A,Ensemble,OE4,0.8307,0.7462,0.9117
+ADNI,participant,A,Ensemble,CITL4,-0.3008,-0.4598,-0.1556
+ADNI,participant,C_plus_CDRSB,Ensemble,C,0.8316,0.8091,0.8527
+ADNI,participant,C_plus_CDRSB,Ensemble,CalSlope,1.1829,1.0534,1.3632
+ADNI,participant,C_plus_CDRSB,Ensemble,AUC2,0.8777,0.8473,0.9056
+ADNI,participant,C_plus_CDRSB,Ensemble,Brier2,0.117,0.1026,0.1318
+ADNI,participant,C_plus_CDRSB,Ensemble,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,C_plus_CDRSB,Ensemble,IPA2,0.3113,0.2166,0.3937
+ADNI,participant,C_plus_CDRSB,Ensemble,Pred2,0.2899,0.2738,0.3061
+ADNI,participant,C_plus_CDRSB,Ensemble,Obs2,0.217,0.1853,0.2471
+ADNI,participant,C_plus_CDRSB,Ensemble,OE2,0.7485,0.651,0.8342
+ADNI,participant,C_plus_CDRSB,Ensemble,CITL2,-0.3875,-0.5583,-0.2479
+ADNI,participant,C_plus_CDRSB,Ensemble,AUC4,0.8827,0.8472,0.9159
+ADNI,participant,C_plus_CDRSB,Ensemble,Brier4,0.1354,0.1173,0.1557
+ADNI,participant,C_plus_CDRSB,Ensemble,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,C_plus_CDRSB,Ensemble,IPA4,0.4037,0.3072,0.4879
+ADNI,participant,C_plus_CDRSB,Ensemble,Pred4,0.447,0.4268,0.4663
+ADNI,participant,C_plus_CDRSB,Ensemble,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,C_plus_CDRSB,Ensemble,OE4,0.7795,0.6987,0.8566
+ADNI,participant,C_plus_CDRSB,Ensemble,CITL4,-0.4131,-0.573,-0.2645
+ADNI,participant,NoAPOE4,Ensemble,C,0.8164,0.7931,0.8405
+ADNI,participant,NoAPOE4,Ensemble,CalSlope,1.2844,1.1594,1.4412
+ADNI,participant,NoAPOE4,Ensemble,AUC2,0.8663,0.835,0.8962
+ADNI,participant,NoAPOE4,Ensemble,Brier2,0.1185,0.1051,0.1313
+ADNI,participant,NoAPOE4,Ensemble,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,NoAPOE4,Ensemble,IPA2,0.3024,0.2263,0.3755
+ADNI,participant,NoAPOE4,Ensemble,Pred2,0.2683,0.2539,0.2835
+ADNI,participant,NoAPOE4,Ensemble,Obs2,0.217,0.1853,0.2471
+ADNI,participant,NoAPOE4,Ensemble,OE2,0.8087,0.702,0.9013
+ADNI,participant,NoAPOE4,Ensemble,CITL2,-0.2801,-0.4566,-0.1406
+ADNI,participant,NoAPOE4,Ensemble,AUC4,0.8666,0.8311,0.8994
+ADNI,participant,NoAPOE4,Ensemble,Brier4,0.141,0.1242,0.1584
+ADNI,participant,NoAPOE4,Ensemble,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,NoAPOE4,Ensemble,IPA4,0.379,0.2979,0.4473
+ADNI,participant,NoAPOE4,Ensemble,Pred4,0.4214,0.4028,0.4406
+ADNI,participant,NoAPOE4,Ensemble,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,NoAPOE4,Ensemble,OE4,0.8269,0.742,0.908
+ADNI,participant,NoAPOE4,Ensemble,CITL4,-0.3089,-0.4693,-0.1614
+ADNI,participant,BaselineOnly,Ensemble,C,0.7443,0.7147,0.7734
+ADNI,participant,BaselineOnly,Ensemble,CalSlope,1.3029,1.1251,1.5096
+ADNI,participant,BaselineOnly,Ensemble,AUC2,0.7912,0.7498,0.8305
+ADNI,participant,BaselineOnly,Ensemble,Brier2,0.1434,0.13,0.1564
+ADNI,participant,BaselineOnly,Ensemble,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,BaselineOnly,Ensemble,IPA2,0.1558,0.0866,0.2115
+ADNI,participant,BaselineOnly,Ensemble,Pred2,0.2797,0.2695,0.2907
+ADNI,participant,BaselineOnly,Ensemble,Obs2,0.217,0.1853,0.2471
+ADNI,participant,BaselineOnly,Ensemble,OE2,0.7759,0.6703,0.8743
+ADNI,participant,BaselineOnly,Ensemble,CITL2,-0.3372,-0.5238,-0.1833
+ADNI,participant,BaselineOnly,Ensemble,AUC4,0.7902,0.742,0.83
+ADNI,participant,BaselineOnly,Ensemble,Brier4,0.1814,0.1663,0.1987
+ADNI,participant,BaselineOnly,Ensemble,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,BaselineOnly,Ensemble,IPA4,0.2008,0.1172,0.2703
+ADNI,participant,BaselineOnly,Ensemble,Pred4,0.4461,0.4327,0.46
+ADNI,participant,BaselineOnly,Ensemble,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,BaselineOnly,Ensemble,OE4,0.7812,0.6938,0.8601
+ADNI,participant,BaselineOnly,Ensemble,CITL4,-0.4093,-0.5855,-0.2601
+ADNI,participant,A,Cox,C,0.8232,0.7991,0.8473
+ADNI,participant,A,Cox,CalSlope,1.2363,1.0939,1.4347
+ADNI,participant,A,Cox,AUC2,0.8707,0.8392,0.9012
+ADNI,participant,A,Cox,Brier2,0.1187,0.1049,0.132
+ADNI,participant,A,Cox,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,A,Cox,IPA2,0.3015,0.2287,0.3644
+ADNI,participant,A,Cox,Pred2,0.2616,0.2478,0.2752
+ADNI,participant,A,Cox,Obs2,0.217,0.1853,0.2471
+ADNI,participant,A,Cox,OE2,0.8296,0.7205,0.9264
+ADNI,participant,A,Cox,CITL2,-0.2454,-0.4232,-0.102
+ADNI,participant,A,Cox,AUC4,0.8666,0.8278,0.901
+ADNI,participant,A,Cox,Brier4,0.1428,0.126,0.1608
+ADNI,participant,A,Cox,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,A,Cox,IPA4,0.3708,0.291,0.4423
+ADNI,participant,A,Cox,Pred4,0.4139,0.395,0.4315
+ADNI,participant,A,Cox,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,A,Cox,OE4,0.8419,0.7545,0.9251
+ADNI,participant,A,Cox,CITL4,-0.2779,-0.4422,-0.1295
+ADNI,participant,A,XGB-shallow,C,0.8243,0.8014,0.847
+ADNI,participant,A,XGB-shallow,CalSlope,1.2984,1.1635,1.4626
+ADNI,participant,A,XGB-shallow,AUC2,0.874,0.8431,0.9029
+ADNI,participant,A,XGB-shallow,Brier2,0.1157,0.1024,0.1295
+ADNI,participant,A,XGB-shallow,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,A,XGB-shallow,IPA2,0.3189,0.2358,0.3871
+ADNI,participant,A,XGB-shallow,Pred2,0.2731,0.2574,0.2891
+ADNI,participant,A,XGB-shallow,Obs2,0.217,0.1853,0.2471
+ADNI,participant,A,XGB-shallow,OE2,0.7946,0.6897,0.8874
+ADNI,participant,A,XGB-shallow,CITL2,-0.3043,-0.4793,-0.1616
+ADNI,participant,A,XGB-shallow,AUC4,0.8754,0.8398,0.9079
+ADNI,participant,A,XGB-shallow,Brier4,0.1355,0.1193,0.1548
+ADNI,participant,A,XGB-shallow,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,A,XGB-shallow,IPA4,0.4029,0.3168,0.4799
+ADNI,participant,A,XGB-shallow,Pred4,0.4269,0.4065,0.4463
+ADNI,participant,A,XGB-shallow,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,A,XGB-shallow,OE4,0.8162,0.7322,0.8946
+ADNI,participant,A,XGB-shallow,CITL4,-0.3314,-0.4923,-0.1871
+ADNI,participant,A,XGB-deep,C,0.8234,0.8005,0.8461
+ADNI,participant,A,XGB-deep,CalSlope,1.3014,1.1715,1.4657
+ADNI,participant,A,XGB-deep,AUC2,0.8739,0.8423,0.902
+ADNI,participant,A,XGB-deep,Brier2,0.1159,0.1024,0.1292
+ADNI,participant,A,XGB-deep,BrierNull2,0.1699,0.151,0.186
+ADNI,participant,A,XGB-deep,IPA2,0.3178,0.2368,0.3866
+ADNI,participant,A,XGB-deep,Pred2,0.2685,0.2533,0.2844
+ADNI,participant,A,XGB-deep,Obs2,0.217,0.1853,0.2471
+ADNI,participant,A,XGB-deep,OE2,0.8081,0.7003,0.9027
+ADNI,participant,A,XGB-deep,CITL2,-0.2811,-0.4593,-0.1377
+ADNI,participant,A,XGB-deep,AUC4,0.8747,0.8383,0.907
+ADNI,participant,A,XGB-deep,Brier4,0.1359,0.1193,0.1552
+ADNI,participant,A,XGB-deep,BrierNull4,0.227,0.2128,0.2372
+ADNI,participant,A,XGB-deep,IPA4,0.4013,0.317,0.4767
+ADNI,participant,A,XGB-deep,Pred4,0.4212,0.4013,0.4403
+ADNI,participant,A,XGB-deep,Obs4,0.3485,0.3071,0.3872
+ADNI,participant,A,XGB-deep,OE4,0.8273,0.7436,0.9079
+ADNI,participant,A,XGB-deep,CITL4,-0.3079,-0.4659,-0.1629

@@ -1,0 +1,15 @@
+Predictor,Development,Held-out NACC,ADNI
+MEM_b,0.2,0.1,0.0
+EXF_b,0.3,0.8,0.0
+LAN_b,0.3,0.8,0.0
+MEM_last,0.1,0.0,0.0
+EXF_last,0.1,0.3,0.0
+LAN_last,0.1,0.3,0.0
+MEM_slope,15.8,12.3,6.7
+EXF_slope,16.0,13.2,6.7
+LAN_slope,16.0,13.1,6.7
+Age,0.0,0.0,0.0
+Sex,0.0,0.0,0.0
+Education,0.4,0.6,0.3
+APOE4,7.9,6.6,5.6
+CDRSB_b,0.0,0.0,2.7

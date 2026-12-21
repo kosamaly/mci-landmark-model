@@ -1,0 +1,114 @@
+{
+  "A": {
+    "config": {
+      "Cox": {
+        "pen": 0.1
+      },
+      "XGB-shallow": {
+        "depth": 2,
+        "eta": 0.02,
+        "rounds": 400
+      },
+      "XGB-deep": {
+        "depth": 4,
+        "eta": 0.02,
+        "rounds": 150
+      }
+    },
+    "weights": {
+      "Cox": 0.35,
+      "XGB-shallow": 0.15,
+      "XGB-deep": 0.5
+    },
+    "oof_C": {
+      "Cox": 0.7848426453352328,
+      "XGB-shallow": 0.788876496985468,
+      "XGB-deep": 0.788611083278524,
+      "Ensemble": 0.7909791849179025
+    }
+  },
+  "C_plus_CDRSB": {
+    "config": {
+      "Cox": {
+        "pen": 0.1
+      },
+      "XGB-shallow": {
+        "depth": 2,
+        "eta": 0.02,
+        "rounds": 400
+      },
+      "XGB-deep": {
+        "depth": 4,
+        "eta": 0.02,
+        "rounds": 300
+      }
+    },
+    "weights": {
+      "Cox": 0.45,
+      "XGB-shallow": 0.05,
+      "XGB-deep": 0.5
+    },
+    "oof_C": {
+      "Cox": 0.8014622985166673,
+      "XGB-shallow": 0.8024349160222782,
+      "XGB-deep": 0.8023812995421735,
+      "Ensemble": 0.8059049455016379
+    }
+  },
+  "NoAPOE4": {
+    "config": {
+      "Cox": {
+        "pen": 0.01
+      },
+      "XGB-shallow": {
+        "depth": 2,
+        "eta": 0.02,
+        "rounds": 400
+      },
+      "XGB-deep": {
+        "depth": 4,
+        "eta": 0.02,
+        "rounds": 150
+      }
+    },
+    "weights": {
+      "Cox": 0.3,
+      "XGB-shallow": 0.35,
+      "XGB-deep": 0.35
+    },
+    "oof_C": {
+      "Cox": 0.7769452532068599,
+      "XGB-shallow": 0.7820667187951479,
+      "XGB-deep": 0.7816909182174,
+      "Ensemble": 0.7835361985236302
+    }
+  },
+  "BaselineOnly": {
+    "config": {
+      "Cox": {
+        "pen": 0.01
+      },
+      "XGB-shallow": {
+        "depth": 2,
+        "eta": 0.02,
+        "rounds": 400
+      },
+      "XGB-deep": {
+        "depth": 4,
+        "eta": 0.02,
+        "rounds": 150
+      }
+    },
+    "weights": {
+      "Cox": 0.4,
+      "XGB-shallow": 0.3,
+      "XGB-deep": 0.3
+    },
+    "oof_C": {
+      "Cox": 0.7452797482305955,
+      "XGB-shallow": 0.7482669867805051,
+      "XGB-deep": 0.7475139299739657,
+      "Ensemble": 0.7504849137538887
+    }
+  }
+}

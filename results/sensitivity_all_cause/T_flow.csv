@@ -1,0 +1,16 @@
+Step,NACC,ADNI
+Participants in merged data,52431,4116
+With valid age and diagnosis,52431,3550
+At least one MCI visit,15943,1658
+Excluded: dementia recorded before index MCI visit,391,10
+Excluded: no follow-up,5291,347
+Excluded: dementia (any type) by 2 y,1789,178
+Excluded: follow-up ended by 2 y,2378,332
+Landmark cohort,6094,791
+Outcome events after landmark,2101,247
+Non-AD dementia after landmark (competing),0,0
+ADNI: landmark participants with a death date,0,108
+"ADNI: dementia-free, died > 1.5 y after last visit (censored)",0,14
+"ADNI: dementia-free, death date precedes last visit (not counted)",0,13
+Excluded: no centre identifier,14,0
+Analysed,6080,791

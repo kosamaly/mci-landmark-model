@@ -1,0 +1,19 @@
+index,Development,Held-out NACC,ADNI
+N,5049,1031,791
+Events,1461,311,231
+Age,74.0 (9.2),75.1 (8.2),73.1 (7.6)
+Female_pct,51.67,52.76,40.96
+Education,15.6 (3.1),15.2 (3.3),16.1 (2.7)
+APOE4_carrier_pct,39.72,41.43,43.37
+CDRSB_mean,1.02,1.31,1.35
+Reverted_by_landmark,822,107,46
+Visits_median,2.0,2.0,4.0
+Last_visit_before_1_5y_pct,80.19,82.06,65.11
+Slope_missing_pct,15.82,12.32,6.7
+Deaths_competing,275,66,23
+NonAD_dementia_competing,243,80,16
+Median_followup_after_landmark,2.9,2.85,3.06
+At_risk_0y,5049,1031,791
+At_risk_2y,2441,479,422
+At_risk_4y,1230,243,220
+At_risk_6y,642,110,131

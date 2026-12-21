@@ -1,0 +1,7 @@
+Cohort,Horizon,Deaths,NonAD_dementia,Risk_death_censored,Cumulative_incidence_competing,Mean_predicted,OE_competing
+Development,2.0,275,243,0.215,0.2065,,
+Development,4.0,275,243,0.3499,0.3272,,
+Held-out NACC,2.0,66,80,0.2322,0.22,0.2691,0.8175
+Held-out NACC,4.0,66,80,0.3774,0.3434,0.4256,0.8068
+ADNI,2.0,23,16,0.2107,0.209,0.2408,0.868
+ADNI,4.0,23,16,0.3273,0.3222,0.3877,0.8311
