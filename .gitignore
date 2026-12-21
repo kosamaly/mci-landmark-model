@@ -1,0 +1,13 @@
+ # Never commit participant data
+*.csv
+!results/**/*.csv
+*.xlsx
+*.zip
+data/
+input/
+results_AD/
+results_ALL/
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.DS_Store
