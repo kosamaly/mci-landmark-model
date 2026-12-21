@@ -1,0 +1,14 @@
+{
+  "title": "Two-year landmark model for predicting progression from MCI to Alzheimer's dementia: analysis code",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "Analysis code for the article 'Development and External Validation of a Two-Year Landmark Model for Predicting Progression from Mild Cognitive Impairment to Alzheimer's Dementia Using Harmonized Cognitive Measures' (Diagnostics, MDPI). The repository contains code and aggregate results only; participant data must be obtained from NACC and ADNI under their data use agreements.",
+  "creators": [
+    {"name": "Elzoghaly, Khaled Osama", "affiliation": "Aswan University, Egypt"},
+    {"name": "Alsalami, Omar Mutab", "affiliation": "Taif University, Saudi Arabia"},
+    {"name": "Hassan, M. R.", "affiliation": "Aswan University, Egypt"},
+    {"name": "El Shenbary, H. A.", "affiliation": "Al-Azhar University, Egypt"}
+  ],
+  "keywords": ["mild cognitive impairment", "Alzheimer's disease", "prognostic model", "landmark analysis", "survival analysis", "external validation", "NACC", "ADNI"]
+}
